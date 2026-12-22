@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>واجب منزلي: التزايد المقارن — بكالوريا 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']]},svg:{fontCache:'none'}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
+<style>
+:root{--main:#0e2a4e;--accent:#e67e22;--coral:#d6414e;--tealc:#0e7a7a;--band:#f0f5fc;--bg:#f7f4ee;--card:#fff;--ink:#121826;--soft:#b9cde6;--ok:#16653d;--bad:#b3261e;--shadow:0 6px 22px rgba(14,42,78,.12)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--main:#7ab8ff;--accent:#ffb066;--coral:#ff8b80;--tealc:#6fe3e3;--band:#16222e;--bg:#0f1720;--card:#18222c;--ink:#e6eef0;--soft:#2b3d4f;--ok:#59d08c;--bad:#ff8b80;--shadow:0 6px 22px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--main:#7ab8ff;--accent:#ffb066;--coral:#ff8b80;--tealc:#6fe3e3;--band:#16222e;--bg:#0f1720;--card:#18222c;--ink:#e6eef0;--soft:#2b3d4f;--ok:#59d08c;--bad:#ff8b80;--shadow:0 6px 22px rgba(0,0,0,.35)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.9 'Amiri','Traditional Arabic',serif;background-image:radial-gradient(circle at 15% 0,var(--band),transparent 40%)}
+mjx-container{direction:ltr;display:inline-block!important;margin:0 .15em!important}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--soft)}
+.bar b{color:var(--main);font-size:1.05em;margin-inline-end:auto}
+button{font:inherit;cursor:pointer;border:1px solid var(--soft);background:var(--card);color:var(--ink);border-radius:12px;padding:4px 14px;transition:.2s}
+button:hover{border-color:var(--main);transform:translateY(-1px)}
+button.on,button.pri{background:var(--main);color:#fff;border-color:var(--main)}
+button.pri{background:var(--accent);border-color:var(--accent)}
+.bar a.pri{font:inherit;border-radius:12px;padding:4px 14px;background:var(--accent);color:#fff;text-decoration:none;transition:.2s}
+.bar a.pri:hover{transform:translateY(-1px);filter:brightness(1.08)}
+main{max-width:900px;margin:0 auto;padding:18px 16px 60px}
+.cover{text-align:center;background:var(--card);border-radius:26px;box-shadow:var(--shadow);padding:38px 20px;margin-bottom:26px;border:1px solid var(--soft);animation:rise .7s both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.badge{width:150px;height:150px;margin:0 auto 14px;border-radius:50%;background:var(--band);border:5px solid var(--main);display:grid;place-content:center;font:700 38px/1.1 'Amiri',serif;color:var(--main);outline:1px solid var(--soft);outline-offset:-14px}
+.badge i{font-style:normal;color:var(--accent);border-top:2px solid var(--main);display:block;margin-top:4px}
+.cover h1{font-size:2.1em;color:var(--main);margin:.2em 0}
+.cover h2{font-size:1.2em;color:var(--accent);margin:.1em 0 .6em}
+.rule{width:140px;height:3px;background:var(--main);margin:10px auto;border-radius:3px}
+.by{display:inline-block;background:var(--band);color:var(--main);font-weight:700;padding:6px 22px;border-radius:12px;margin-top:10px}
+.idx{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.idx a{color:var(--main);text-decoration:none;border:1px solid var(--soft);padding:2px 14px;border-radius:20px}
+.idx a:hover{background:var(--main);color:#fff}
+h3.sec{background:var(--main);color:#fff;text-align:center;border-radius:14px;padding:4px 10px;margin:30px 0 14px;font-size:1.1em}
+.exo{background:var(--card);border:1px solid var(--soft);border-radius:18px;padding:16px 18px;margin-bottom:14px;box-shadow:var(--shadow);animation:rise .5s both}
+.exo h4{margin:0 0 8px;color:var(--main);font-size:1.05em}
+.exo .meta{font-size:.85em;color:var(--coral);font-weight:700;margin-bottom:6px}
+.exo ol{margin:6px 0 0;padding-inline-start:1.6em}
+.exo li{margin-bottom:6px}
+.exo .hint{margin-top:8px;padding:8px 12px;border-radius:10px;background:var(--band);border-inline-start:4px solid var(--coral);font-size:.9em}
+.graph{background:var(--card);border:1px solid var(--soft);border-radius:18px;padding:10px;margin:14px 0;box-shadow:var(--shadow)}
+.graph svg{width:100%;height:auto;display:block}
+.graph figcaption{text-align:center;color:var(--main);font-weight:700;margin-top:4px}
+.locked{background:var(--card);border:1px solid var(--soft);border-radius:18px;padding:16px 18px;margin-bottom:14px;box-shadow:var(--shadow)}
+.locked .lockbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.locked input{font:inherit;padding:6px 12px;border-radius:12px;border:1px solid var(--soft);background:var(--card);color:var(--ink);min-width:150px}
+.locked .msg{color:var(--coral);font-weight:700;margin-top:8px}
+.locked.open{border-color:var(--ok)}
+.locked .content{display:none;margin-top:12px}
+.locked.open .content{display:block}
+.qcm{background:var(--band);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.qcm b{color:var(--main)}
+.qcm .opt{margin:4px 0}
+.qcm .opt.ok{color:var(--ok);font-weight:700}
+.hide{display:none!important}
+.toast{position:fixed;inset-inline:0;bottom:18px;margin:auto;width:max-content;max-width:90%;background:var(--main);color:#fff;padding:8px 20px;border-radius:14px;opacity:0;pointer-events:none;transition:.3s}
+.toast.show{opacity:1}
+body.print{--card:#fff;--bg:#fff;--ink:#111;--band:#ebf3f6;--soft:#d0dbe1;--main:#075466;--accent:#d66036;--ok:#16653d;background:#fff;background-image:none}
+body.print .bar{display:none}
+body.print .exo,body.print .cover,body.print .locked,body.print .graph{box-shadow:none;animation:none;break-inside:avoid}
+body.print .locked .content{display:block}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>📘 واجب: التزايد المقارن</b>
+  <button data-f="all" class="on">الكل</button>
+  <button data-f="exos">التمارين</button>
+  <button data-f="graphs">التمثيلات</button>
+  <button id="showAll">إظهار الحل</button>
+  <button id="theme" title="الوضع الليلي">🌓</button>
+  <a id="pdf" class="pri" href="wajib_tazayud.pdf" download="wajib_tazayud.pdf">⬇ تحميل PDF</a>
+</div>
+<main>
+  <section class="cover" id="cover">
+    <div class="badge">\(e^x\)<i>\(x^n\)</i></div>
+    <h1>التزايد المقارن</h1>
+    <h2>واجب منزلي: خمسة تمارين متدرجة</h2>
+    <div class="rule"></div>
+    <div style="color:var(--main);font-weight:700">الدالة الأسية · الدالة اللوغاريتمية · النهايات</div>
+    <div style="color:var(--main)">السنة الثالثة ثانوي · الشعب العلمية · بكالوريا 2027</div>
+    <div class="by">إعداد الأستاذ: بن الدين بويعقوب</div>
+    <div class="idx"><a href="#s1">التمارين</a><a href="#s2">التمثيلات</a><a href="#s3">الحل السري</a></div>
+  </section>
+
+  <h3 class="sec" id="s1" data-k="exos">التمارين</h3>
+
+  <section class="exo" data-k="exos">
+    <div class="meta">التمرين الأول — النهايات المألوفة (3 نقاط)</div>
+    <h4>احسب النهايات الآتية:</h4>
+    <ol>
+      <li>\(\displaystyle\lim_{x\to+\infty}\frac{e^{x}}{x^{2}+x+1}\)</li>
+      <li>\(\displaystyle\lim_{x\to-\infty}\left(x^{3}+2x^{2}-1\right)e^{x}\)</li>
+      <li>\(\displaystyle\lim_{x\to0^{+}}\left(x^{2}-x\right)\ln x\)</li>
+    </ol>
+    <div class="hint"><b>إرشاد:</b> في السؤال 1 أخرج \(x^{2}\) من المقام، وفي السؤال 2 انشر الجداء.</div>
+  </section>
+
+  <section class="exo" data-k="exos">
+    <div class="meta">التمرين الثاني — إزالة حالات عدم التعيين (4 نقاط)</div>
+    <h4>احسب النهايات الآتية:</h4>
+    <ol>
+      <li>\(\displaystyle\lim_{x\to+\infty}\bigl(x-\ln(x+1)\bigr)\)</li>
+      <li>\(\displaystyle\lim_{x\to+\infty}\left(e^{x}-x^{3}\right)\)</li>
+      <li>\(\displaystyle\lim_{x\to+\infty}\frac{e^{x}+x}{x^{2}+\ln x}\)</li>
+    </ol>
+    <div class="hint"><b>إرشاد:</b> اكتب \(\ln(x+1)=\ln x+\ln(1+1/x)\) ثم أخرج \(x\) عاملًا مشتركًا.</div>
+  </section>
+
+  <section class="exo" data-k="exos">
+    <div class="meta">التمرين الثالث — تغيير المتغير (4 نقاط)</div>
+    <h4>احسب النهايات الآتية بتغيير المتغير المناسب:</h4>
+    <ol>
+      <li>\(\displaystyle\lim_{x\to+\infty}\frac{e^{\sqrt{x}}}{x}\)</li>
+      <li>\(\displaystyle\lim_{x\to-\infty}x^{2}e^{3x}\)</li>
+      <li>\(\displaystyle\lim_{x\to0^{+}}\sqrt{x}\,\ln x\)</li>
+      <li>\(\displaystyle\lim_{x\to+\infty}\frac{\ln x}{\sqrt{x}}\)</li>
+    </ol>
+    <div class="hint"><b>إرشاد:</b> ضع \(X=\sqrt{x}\) في الأسئلة 1 و3 و4، وضع \(X=3x\) في السؤال 2.</div>
+  </section>
+
+  <section class="exo" data-k="exos">
+    <div class="meta">التمرين الرابع — دالة لوغاريتمية ومقارنة أعداد (5 نقاط)</div>
+    <h4>لتكن \(f(x)=\dfrac{\ln x}{x}\) على \(]0;+\infty[\):</h4>
+    <ol>
+      <li>احسب النهايتين عند \(0^{+}\) وعند \(+\infty\)، وفسّرهما هندسيًّا.</li>
+      <li>بيّن أنّ \(f'(x)=\dfrac{1-\ln x}{x^{2}}\)، ثم شكّل جدول التغيرات.</li>
+      <li>استنتج أنّ \(\ln x\le\dfrac{x}{e}\) من أجل كل \(x>0\).</li>
+      <li>قارن \(e^{\pi}\) و\(\pi^{e}\)، وبيّن أن \(n^{n+1}>(n+1)^n\) من أجل \(n\ge3\).</li>
+    </ol>
+  </section>
+
+  <section class="exo" data-k="exos">
+    <div class="meta">التمرين الخامس — دراسة دالة أسية وحصر (4 نقاط)</div>
+    <h4>لتكن \(f(x)=x^{2}e^{-x}\) على \(\mathbb R\):</h4>
+    <ol>
+      <li>احسب النهايتين عند \(+\infty\) و\(-\infty\)، وفسّر الأولى هندسيًّا.</li>
+      <li>بيّن أنّ \(f'(x)=x(2-x)e^{-x}\)، ثم شكّل جدول التغيرات.</li>
+      <li>استنتج أنّ \(x^{2}e^{-x}\le4e^{-2}\)، ثم \(e^{x}\ge\dfrac{e^{2}}{4}x^{2}\).</li>
+      <li>استنتج \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}}{x}\).</li>
+      <li>ناقش بيانيًّا حسب \(k\) عدد حلول \(f(x)=k\).</li>
+    </ol>
+  </section>
+
+  <h3 class="sec" id="s2" data-k="graphs">التمثيلات البيانية</h3>
+
+  <figure class="graph" data-k="graphs">
+    <svg viewBox="0 0 620 300" role="img" aria-label="منحنى f(x)=ln(x)/x">
+      <rect width="620" height="300" fill="var(--card)"/>
+      <g stroke="var(--soft)" stroke-width="0.6">
+        <path d="M40 20 V280 M110 20 V280 M180 20 V280 M250 20 V280 M320 20 V280 M390 20 V280 M460 20 V280 M530 20 V280"/>
+        <path d="M40 40 H580 M40 90 H580 M40 140 H580 M40 190 H580 M40 240 H580"/>
+      </g>
+      <g stroke="var(--main)" stroke-width="1.6">
+        <path d="M40 190 H580"/>
+        <path d="M110 20 V280"/>
+      </g>
+      <path d="M140 250 C 180 120, 220 55, 260 45 C 300 40, 340 60, 380 100 C 430 150, 480 175, 560 182"
+            fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="260" cy="45" r="5" fill="var(--accent)"/>
+      <text x="268" y="38" fill="var(--accent)" font-size="14" font-family="Amiri">(e ; 1/e)</text>
+      <text x="500" y="200" fill="var(--main)" font-size="15" font-family="Amiri">f(x)=ln x / x</text>
+    </svg>
+    <figcaption>التمرين الرابع: \(f(x)=\dfrac{\ln x}{x}\) — قمة عند \(x=e\)، وقيمة عظمى \(1/e\).</figcaption>
+  </figure>
+
+  <figure class="graph" data-k="graphs">
+    <svg viewBox="0 0 620 300" role="img" aria-label="منحنى f(x)=x^2 e^{-x}">
+      <rect width="620" height="300" fill="var(--card)"/>
+      <g stroke="var(--soft)" stroke-width="0.6">
+        <path d="M40 20 V280 M110 20 V280 M180 20 V280 M250 20 V280 M320 20 V280 M390 20 V280 M460 20 V280 M530 20 V280"/>
+        <path d="M40 40 H580 M40 90 H580 M40 140 H580 M40 190 H580 M40 240 H580"/>
+      </g>
+      <g stroke="var(--main)" stroke-width="1.6">
+        <path d="M40 260 H580"/>
+        <path d="M150 20 V280"/>
+      </g>
+      <path d="M55 40 C 95 80, 130 160, 150 260 C 170 180, 190 110, 220 90 C 260 70, 320 85, 380 130 C 440 170, 500 200, 570 215"
+            fill="none" stroke="var(--tealc)" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="220" cy="90" r="5" fill="var(--coral)"/>
+      <text x="228" y="82" fill="var(--coral)" font-size="14" font-family="Amiri">(2 ; 4e⁻²)</text>
+      <text x="470" y="235" fill="var(--tealc)" font-size="15" font-family="Amiri">f(x)=x² e⁻ˣ</text>
+    </svg>
+    <figcaption>التمرين الخامس: \(f(x)=x^{2}e^{-x}\) — عظمى عند \(x=2\) وقيمتها \(4e^{-2}\).</figcaption>
+  </figure>
+
+  <h3 class="sec" id="s3" data-k="locked">الحل السري (لا يُفتح إلا بالإجابة الصحيحة)</h3>
+  <div class="locked" id="lock" data-k="locked">
+    <p>أدخل الإجابة الصحيحة لفتح الحل المفصل — قيمة \(k\) التي تجعل المعادلة تقبل حلًا وحيدًا:</p>    <div class="lockbar">
+      <input id="lockInput" placeholder="اكتب الإجابة هنا..." autocomplete="off">
+      <button id="lockBtn" class="pri">فتح الحل</button>
+    </div>
+    <div class="msg" id="lockMsg"></div>
+    <div class="content" id="lockContent">
+      <h4 style="color:var(--main);margin-top:0">التمرين الأول</h4>
+      <div class="qcm"><b>1)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}}{x^{2}+x+1}=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
+      <div class="qcm"><b>2)</b> \(\displaystyle\lim_{x\to-\infty}(x^{3}+2x^{2}-1)e^{x}=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(+\infty\)</span> — <span class="opt">ج) \(-\infty\)</span></div>
+      <div class="qcm"><b>3)</b> \(\displaystyle\lim_{x\to0^{+}}(x^{2}-x)\ln x=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt">ج) \(+\infty\)</span></div>
+
+      <h4 style="color:var(--main)">التمرين الثاني</h4>
+      <div class="qcm"><b>1)</b> \(\displaystyle\lim_{x\to+\infty}\bigl(x-\ln(x+1)\bigr)=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
+      <div class="qcm"><b>2)</b> \(\displaystyle\lim_{x\to+\infty}(e^{x}-x^{3})=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
+      <div class="qcm"><b>3)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}+x}{x^{2}+\ln x}=\) <span class="opt">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt ok">ج) \(+\infty\)</span></div>
+
+      <h4 style="color:var(--main)">التمرين الثالث</h4>
+      <div class="qcm"><b>1)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{\sqrt{x}}}{x}=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
+      <div class="qcm"><b>2)</b> \(\displaystyle\lim_{x\to-\infty}x^{2}e^{3x}=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(+\infty\)</span> — <span class="opt">ج) \(-\infty\)</span></div>
+      <div class="qcm"><b>3)</b> \(\displaystyle\lim_{x\to0^{+}}\sqrt{x}\,\ln x=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt">ج) \(-\infty\)</span></div>
+      <div class="qcm"><b>4)</b> \(\displaystyle\lim_{x\to+\infty}\frac{\ln x}{\sqrt{x}}=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt">ج) \(+\infty\)</span></div>
+
+      <h4 style="color:var(--main)">التمرين الرابع</h4>
+      <div class="qcm"><b>1)</b> النهايتان عند \(0^{+}\) و\(+\infty\) هما: <span class="opt ok">أ) \(-\infty\) و\(0\)</span> — <span class="opt">ب) \(+\infty\) و\(0\)</span> — <span class="opt">ج) \(0\) و\(+\infty\)</span></div>
+      <div class="qcm"><b>2)</b> القيمة العظمى لـ \(f\) هي: <span class="opt">أ) \(1\)</span> — <span class="opt ok">ب) \(1/e\)</span> — <span class="opt">ج) \(e\)</span></div>
+      <div class="qcm"><b>3)</b> من جدول التغيرات: <span class="opt ok">أ) \(\ln x\le x/e\)</span> — <span class="opt">ب) \(\ln x\ge x/e\)</span> — <span class="opt">ج) \(\ln x=x/e\)</span></div>
+      <div class="qcm"><b>4-أ)</b> مقارنة \(e^{\pi}\) و\(\pi^{e}\): <span class="opt ok">أ) \(e^{\pi}>\pi^{e}\)</span> — <span class="opt">ب) \(e^{\pi}<\pi^{e}\)</span> — <span class="opt">ج) متساويان</span></div>
+      <div class="qcm"><b>4-ب)</b> من أجل \(n\ge3\): <span class="opt ok">أ) \(n^{n+1}>(n+1)^{n}\)</span> — <span class="opt">ب) \(n^{n+1}<(n+1)^{n}\)</span> — <span class="opt">ج) متساويان</span></div>
+
+      <h4 style="color:var(--main)">التمرين الخامس</h4>
+      <div class="qcm"><b>1)</b> النهايتان عند \(+\infty\) و\(-\infty\): <span class="opt ok">أ) \(0\) و\(+\infty\)</span> — <span class="opt">ب) \(+\infty\) و\(0\)</span> — <span class="opt">ج) \(0\) و\(0\)</span></div>
+      <div class="qcm"><b>2)</b> القيمة العظمى لـ \(f\): <span class="opt">أ) \(1\)</span> — <span class="opt">ب) \(e^{-1}\)</span> — <span class="opt ok">ج) \(4e^{-2}\)</span></div>
+      <div class="qcm"><b>3)</b> من أجل \(x\ge0\): <span class="opt ok">أ) \(e^{x}\ge\frac{e^{2}}{4}x^{2}\)</span> — <span class="opt">ب) \(e^{x}\le\frac{e^{2}}{4}x^{2}\)</span> — <span class="opt">ج) متساويان</span></div>
+      <div class="qcm"><b>4)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}}{x}=\) <span class="opt">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt ok">ج) \(+\infty\)</span></div>
+      <div class="qcm"><b>5)</b> عدد حلول \(f(x)=k\) من أجل \(k<0\): <span class="opt ok">أ) لا حل</span> — <span class="opt">ب) حل وحيد</span> — <span class="opt">ج) حلان</span></div>
+      <div class="qcm"><b>5-تكملة)</b> من أجل \(0<k<4e^{-2}\): <span class="opt">أ) لا حل</span> — <span class="opt">ب) حل وحيد</span> — <span class="opt ok">ج) ثلاثة حلول</span></div>
+      <div class="qcm"><b>5-تكملة)</b> من أجل \(k=0\): <span class="opt ok">أ) حل وحيد \(x=0\)</span> — <span class="opt">ب) لا حل</span> — <span class="opt">ج) حلان</span></div>
+      <p style="color:var(--ok);font-weight:700">✅ تم فتح الحل السري بنجاح.</p>
+    </div>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s);
+function typeset(el){ if(window.MathJax&&MathJax.typesetPromise) return MathJax.typesetPromise(el?[el]:undefined).catch(()=>{}); }
+(function wait(){ if(window.MathJax&&MathJax.typesetPromise) typeset(); else setTimeout(wait,150); })();
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f; document.querySelectorAll('[data-k]').forEach(e=>e.classList.toggle('hide',f!=='all'&&e.dataset.k!==f));
+});
+$('#showAll').onclick=e=>{const on=document.body.classList.toggle('all');e.target.textContent=on?'إخفاء الحل':'إظهار الحل';};
+$('#theme').onclick=()=>{const h=document.documentElement,dark=getComputedStyle(h).getPropertyValue('--bg').trim()==='#0f1720';h.dataset.theme=dark?'light':'dark';};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),3200);}
+const SECRET='k=0';
+$('#lockBtn').onclick=()=>{
+  const v=($('#lockInput').value||'').replace(/\s+/g,'').toLowerCase();
+  if(v==='k=0'||v==='0'||v==='k0'){
+    $('#lock').classList.add('open');
+    $('#lockMsg').textContent='✅ إجابة صحيحة، تم فتح الحل.';
+    $('#lockMsg').style.color='var(--ok)';
+    typeset($('#lockContent'));
+    toast('تم فتح الحل السري');
+  } else {
+    $('#lockMsg').textContent='❌ إجابة خاطئة، حاول مرة أخرى.';
+    $('#lockMsg').style.color='var(--bad)';
+  }
+};
+</script>
+</body>
+</html>
