@@ -47,11 +47,15 @@ h3.sec{background:var(--main);color:#fff;text-align:center;border-radius:14px;pa
 .graph figcaption{text-align:center;color:var(--main);font-weight:700;margin-top:4px}
 .locked{background:var(--card);border:1px solid var(--soft);border-radius:18px;padding:16px 18px;margin-bottom:14px;box-shadow:var(--shadow)}
 .locked .lockbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.locked input{font:inherit;padding:6px 12px;border-radius:12px;border:1px solid var(--soft);background:var(--card);color:var(--ink);min-width:150px}
-.locked .msg{color:var(--coral);font-weight:700;margin-top:8px}
+.locked input{font:inherit;padding:6px 12px;border-radius:12px;border:1px solid var(--soft);background:var(--card);color:var(--ink);min-width:130px}
+.locked .msg{color:var(--coral);font-weight:700}
 .locked.open{border-color:var(--ok)}
 .locked .content{display:none;margin-top:12px}
 .locked.open .content{display:block}
+.gate{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0;padding:8px 10px;border:1px solid var(--soft);border-radius:12px;background:var(--band)}
+.gate label{flex:1 1 100%;margin-bottom:4px}
+.gate input{flex:1;min-width:130px}
+.gate .msg{font-weight:700;min-width:1.4em}
 .qcm{background:var(--band);border-radius:14px;padding:12px 14px;margin-bottom:10px}
 .qcm b{color:var(--main)}
 .qcm .opt{margin:4px 0}
@@ -188,46 +192,49 @@ body.print .locked .content{display:block}
     <figcaption>التمرين الخامس: \(f(x)=x^{2}e^{-x}\) — عظمى عند \(x=2\) وقيمتها \(4e^{-2}\).</figcaption>
   </figure>
 
-  <h3 class="sec" id="s3" data-k="locked">الحل السري (لا يُفتح إلا بالإجابة الصحيحة)</h3>
+  <h3 class="sec" id="s3" data-k="locked">الحل   — بوابة عددية (اجتز التمارين الخمسة)</h3>
   <div class="locked" id="lock" data-k="locked">
-    <p>أدخل الإجابة الصحيحة لفتح الحل المفصل — قيمة \(k\) التي تجعل المعادلة تقبل حلًا وحيدًا:</p>    <div class="lockbar">
-      <input id="lockInput" placeholder="اكتب الإجابة هنا..." autocomplete="off">
-      <button id="lockBtn" class="pri">فتح الحل</button>
+    <p>أجب عن الأسئلة العددية التالية بدقة. لا يُفتح الحل إلا إذا كانت كل الإجابات صحيحة:</p>
+
+    <div class="gate">
+      <label><b>التمرين 1:</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}}{x^{2}+x+1}=\) </label>
+      <input id="g1" placeholder="اكتب النهاية (مثال: +inf أو 0)">
+      <span class="msg" id="m1"></span>
+    </div>
+
+    <div class="gate">
+      <label><b>التمرين 2:</b> \(\displaystyle\lim_{x\to+\infty}\left(e^{x}-x^{3}\right)=\) </label>
+      <input id="g2" placeholder="اكتب النهاية">
+      <span class="msg" id="m2"></span>
+    </div>
+
+    <div class="gate">
+      <label><b>التمرين 3:</b> \(\displaystyle\lim_{x\to+\infty}\frac{\ln x}{\sqrt{x}}=\) </label>
+      <input id="g3" placeholder="اكتب النهاية">
+      <span class="msg" id="m3"></span>
+    </div>
+
+    <div class="gate">
+      <label><b>التمرين 4:</b> القيمة العظمى للدالة \(f(x)=\dfrac{\ln x}{x}\) هي:</label>
+      <input id="g4" placeholder="مثال: 5/e أو 0.3">
+      <span class="msg" id="m4"></span>
+    </div>
+
+    <div class="gate">
+      <label><b>التمرين 5:</b> قيمة \(k\) التي تجعل المعادلة \(f(x)=k\) تقبل حلًا وحيدًا (مع \(f(x)=x^{2}e^{-x}\)):</label>
+      <input id="g5" placeholder="اكتب قيمة k">
+      <span class="msg" id="m5"></span>
+    </div>
+
+    <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+      <button id="lockBtn" class="pri">تحقق وافتح الحل</button>
+      <button id="resetBtn">مسح</button>
     </div>
     <div class="msg" id="lockMsg"></div>
+
     <div class="content" id="lockContent">
-      <h4 style="color:var(--main);margin-top:0">التمرين الأول</h4>
-      <div class="qcm"><b>1)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}}{x^{2}+x+1}=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
-      <div class="qcm"><b>2)</b> \(\displaystyle\lim_{x\to-\infty}(x^{3}+2x^{2}-1)e^{x}=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(+\infty\)</span> — <span class="opt">ج) \(-\infty\)</span></div>
-      <div class="qcm"><b>3)</b> \(\displaystyle\lim_{x\to0^{+}}(x^{2}-x)\ln x=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt">ج) \(+\infty\)</span></div>
-
-      <h4 style="color:var(--main)">التمرين الثاني</h4>
-      <div class="qcm"><b>1)</b> \(\displaystyle\lim_{x\to+\infty}\bigl(x-\ln(x+1)\bigr)=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
-      <div class="qcm"><b>2)</b> \(\displaystyle\lim_{x\to+\infty}(e^{x}-x^{3})=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
-      <div class="qcm"><b>3)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}+x}{x^{2}+\ln x}=\) <span class="opt">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt ok">ج) \(+\infty\)</span></div>
-
-      <h4 style="color:var(--main)">التمرين الثالث</h4>
-      <div class="qcm"><b>1)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{\sqrt{x}}}{x}=\) <span class="opt">أ) \(0\)</span> — <span class="opt ok">ب) \(+\infty\)</span> — <span class="opt">ج) \(1\)</span></div>
-      <div class="qcm"><b>2)</b> \(\displaystyle\lim_{x\to-\infty}x^{2}e^{3x}=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(+\infty\)</span> — <span class="opt">ج) \(-\infty\)</span></div>
-      <div class="qcm"><b>3)</b> \(\displaystyle\lim_{x\to0^{+}}\sqrt{x}\,\ln x=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt">ج) \(-\infty\)</span></div>
-      <div class="qcm"><b>4)</b> \(\displaystyle\lim_{x\to+\infty}\frac{\ln x}{\sqrt{x}}=\) <span class="opt ok">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt">ج) \(+\infty\)</span></div>
-
-      <h4 style="color:var(--main)">التمرين الرابع</h4>
-      <div class="qcm"><b>1)</b> النهايتان عند \(0^{+}\) و\(+\infty\) هما: <span class="opt ok">أ) \(-\infty\) و\(0\)</span> — <span class="opt">ب) \(+\infty\) و\(0\)</span> — <span class="opt">ج) \(0\) و\(+\infty\)</span></div>
-      <div class="qcm"><b>2)</b> القيمة العظمى لـ \(f\) هي: <span class="opt">أ) \(1\)</span> — <span class="opt ok">ب) \(1/e\)</span> — <span class="opt">ج) \(e\)</span></div>
-      <div class="qcm"><b>3)</b> من جدول التغيرات: <span class="opt ok">أ) \(\ln x\le x/e\)</span> — <span class="opt">ب) \(\ln x\ge x/e\)</span> — <span class="opt">ج) \(\ln x=x/e\)</span></div>
-      <div class="qcm"><b>4-أ)</b> مقارنة \(e^{\pi}\) و\(\pi^{e}\): <span class="opt ok">أ) \(e^{\pi}>\pi^{e}\)</span> — <span class="opt">ب) \(e^{\pi}<\pi^{e}\)</span> — <span class="opt">ج) متساويان</span></div>
-      <div class="qcm"><b>4-ب)</b> من أجل \(n\ge3\): <span class="opt ok">أ) \(n^{n+1}>(n+1)^{n}\)</span> — <span class="opt">ب) \(n^{n+1}<(n+1)^{n}\)</span> — <span class="opt">ج) متساويان</span></div>
-
-      <h4 style="color:var(--main)">التمرين الخامس</h4>
-      <div class="qcm"><b>1)</b> النهايتان عند \(+\infty\) و\(-\infty\): <span class="opt ok">أ) \(0\) و\(+\infty\)</span> — <span class="opt">ب) \(+\infty\) و\(0\)</span> — <span class="opt">ج) \(0\) و\(0\)</span></div>
-      <div class="qcm"><b>2)</b> القيمة العظمى لـ \(f\): <span class="opt">أ) \(1\)</span> — <span class="opt">ب) \(e^{-1}\)</span> — <span class="opt ok">ج) \(4e^{-2}\)</span></div>
-      <div class="qcm"><b>3)</b> من أجل \(x\ge0\): <span class="opt ok">أ) \(e^{x}\ge\frac{e^{2}}{4}x^{2}\)</span> — <span class="opt">ب) \(e^{x}\le\frac{e^{2}}{4}x^{2}\)</span> — <span class="opt">ج) متساويان</span></div>
-      <div class="qcm"><b>4)</b> \(\displaystyle\lim_{x\to+\infty}\frac{e^{x}}{x}=\) <span class="opt">أ) \(0\)</span> — <span class="opt">ب) \(1\)</span> — <span class="opt ok">ج) \(+\infty\)</span></div>
-      <div class="qcm"><b>5)</b> عدد حلول \(f(x)=k\) من أجل \(k<0\): <span class="opt ok">أ) لا حل</span> — <span class="opt">ب) حل وحيد</span> — <span class="opt">ج) حلان</span></div>
-      <div class="qcm"><b>5-تكملة)</b> من أجل \(0<k<4e^{-2}\): <span class="opt">أ) لا حل</span> — <span class="opt">ب) حل وحيد</span> — <span class="opt ok">ج) ثلاثة حلول</span></div>
-      <div class="qcm"><b>5-تكملة)</b> من أجل \(k=0\): <span class="opt ok">أ) حل وحيد \(x=0\)</span> — <span class="opt">ب) لا حل</span> — <span class="opt">ج) حلان</span></div>
-      <p style="color:var(--ok);font-weight:700">✅ تم فتح الحل السري بنجاح.</p>
+      <h4 style="color:var(--main);margin-top:0">الحل المفصل</h4>
+      <p>… (الحل الكامل للتمارين الخمسة) …</p>
     </div>
   </div>
 </main>
@@ -243,19 +250,43 @@ document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{
 $('#showAll').onclick=e=>{const on=document.body.classList.toggle('all');e.target.textContent=on?'إخفاء الحل':'إظهار الحل';};
 $('#theme').onclick=()=>{const h=document.documentElement,dark=getComputedStyle(h).getPropertyValue('--bg').trim()==='#0f1720';h.dataset.theme=dark?'light':'dark';};
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),3200);}
-const SECRET='k=0';
-$('#lockBtn').onclick=()=>{
-  const v=($('#lockInput').value||'').replace(/\s+/g,'').toLowerCase();
-  if(v==='k=0'||v==='0'||v==='k0'){
-    $('#lock').classList.add('open');
-    $('#lockMsg').textContent='✅ إجابة صحيحة، تم فتح الحل.';
-    $('#lockMsg').style.color='var(--ok)';
-    typeset($('#lockContent'));
-    toast('تم فتح الحل السري');
+
+function norm(s){return (s||'').replace(/\s+/g,'').toLowerCase();}
+const gates=[
+  {id:'g1', test:v=> v==='+inf'||v==='inf'||v==='+∞'||v.includes('inf')},
+  {id:'g2', test:v=> v==='+inf'||v==='inf'||v==='+∞'||v.includes('inf')},
+  {id:'g3', test:v=> v==='0'||v==='zero'||v==='zéro'},
+  {id:'g4', test:v=> v==='1/e'||v==='e-1'||v==='e^-1'||Math.abs(parseFloat(v)-0.3679)<0.02},
+  {id:'g5', test:v=> v==='k=0'||v==='0'||v==='k0'}
+];
+
+document.getElementById('lockBtn').onclick=()=>{
+  let allOk=true;
+  gates.forEach((g,i)=>{
+    const val=norm(document.getElementById(g.id).value);
+    const ok=g.test(val);
+    const msg=document.getElementById('m'+(i+1));
+    if(ok){ msg.textContent='✅'; msg.style.color='var(--ok)'; }
+    else { msg.textContent='❌'; msg.style.color='var(--bad)'; allOk=false; }
+  });
+  if(allOk){
+    document.getElementById('lock').classList.add('open');
+    document.getElementById('lockMsg').textContent='🎉 أحسنت! كل الإجابات صحيحة، تم فتح الحل.';
+    document.getElementById('lockMsg').style.color='var(--ok)';
+    typeset(document.getElementById('lockContent'));
+    toast('تم فتح الحل');
   } else {
-    $('#lockMsg').textContent='❌ إجابة خاطئة، حاول مرة أخرى.';
-    $('#lockMsg').style.color='var(--bad)';
+    document.getElementById('lockMsg').textContent='❌ ليست كل الإجابات صحيحة. راجع التمارين وحاول مرة أخرى.';
+    document.getElementById('lockMsg').style.color='var(--bad)';
   }
+};
+
+document.getElementById('resetBtn').onclick=()=>{
+  gates.forEach((g,i)=>{
+    document.getElementById(g.id).value='';
+    document.getElementById('m'+(i+1)).textContent='';
+  });
+  document.getElementById('lockMsg').textContent='';
 };
 </script>
 </body>
